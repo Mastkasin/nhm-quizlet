@@ -1,0 +1,4 @@
+# Python 3.8+ required.
+# `requests` is optional (nhm_step_by_step.py falls back to built-in urllib),
+# but strongly recommended for persistent HTTP keep-alive speed across large NHM departments.
+requests>=2.31.0
