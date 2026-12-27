@@ -1,0 +1,32 @@
+NHM London Quizlet Archive — Mineralogy (MIN)
+Total Raw Specimens Scanned: 377,374
+Unique Terms Exported:       50,430
+Total Quizlet Sets (<=2000): 26
+==============================================================================
+
+NHM_MIN_Part_01_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 01/26 (" Black matrix breccia". Silver dominated epithermal deposit in andesite volcanics. High-grade with >0.1oz/ton Au – A beautiful, vuggy, pure epidote cemented fault(?) breccia containing angular to sub-angular clasts of brownish volcanics which vary widely in size from 10 cm to 1 mm. This outcrops as a 5 m linear trend just below the high water mark of a small reservoir. It occurs within the Nelungaloo sequence of high-K to shoshonitic basalts, marine shales and volcaniclastics, thought to be of Early Ordovician age. It is unknown if this is related to a mineralised hydrothermal system or not.)
+NHM_MIN_Part_02_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 02/26 (A bomb – Anorthosite (Olivine Monzonite))
+NHM_MIN_Part_03_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 03/26 (Anorthosite / pegmatoid reef – Basic tonalite)
+NHM_MIN_Part_04_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 04/26 (Basic Tuff – Breccia broccatelione marble)
+NHM_MIN_Part_05_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 05/26 (Breccia cap – Carbonated dike)
+NHM_MIN_Part_06_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 06/26 (Carbonated epidiorite – Coarse Feldspar porphyroblastic gneiss)
+NHM_MIN_Part_07_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 07/26 (Coarse felsitic agglomerate – Crushed rock samples: Biotite/Hornblende dacite with quartz eyes)
+NHM_MIN_Part_08_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 08/26 (Crushed rock samples: Breccia ,pumice clasts, baryte matrix, minor vuggy silica – Elterwater stone (volcanic slate))
+NHM_MIN_Part_09_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 09/26 (Elura Gossan – Fine to medium grained quartz sand and small shell fragments)
+NHM_MIN_Part_10_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 10/26 (Fine to medium grained quartz sand with small rounded pebbles of sandstone siltstone, chert and quartzite, overlying a reddish brown stily boulder-clay – Gibbsite)
+NHM_MIN_Part_11_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 11/26 (Gibbsite rock, occurring assd. With bauxite – Grey chalkûcenomanian)
+NHM_MIN_Part_12_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 12/26 (Grey chert or quartzite – Hornblende? granite)
+NHM_MIN_Part_13_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 13/26 (Hornblende? rock – Kastor 1520)
+NHM_MIN_Part_14_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 14/26 (Kata-mylonite – Low-grade amphibole-schist (Quartz-albite-amphibole-chlorite-epidote-schist))
+NHM_MIN_Part_15_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 15/26 (Low-grade amphibolite – melilitic tuff)
+NHM_MIN_Part_16_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 16/26 (Melilitic Tuff(?) – Nantan)
+NHM_MIN_Part_17_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 17/26 (Nantokite – Orlovka)
+NHM_MIN_Part_18_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 18/26 (Orlymanite – Plymouth)
+NHM_MIN_Part_19_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 19/26 (Plymouth black marble – Quartz hornblende andesite)
+NHM_MIN_Part_20_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 20/26 (Quartz Hornblende Diorite – Rocks (45))
+NHM_MIN_Part_21_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 21/26 (Rocks (5) – Sericite-quartz-ore schist)
+NHM_MIN_Part_22_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 22/26 (Sericite-quartz-ore tourmaline – Smear, sample missing, ?pliocene)
+NHM_MIN_Part_23_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 23/26 (Smear, soft chalk – Tervoux construction)
+NHM_MIN_Part_24_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 24/26 (Teschenite – Veinlets of epidote within biotite quartz monzonite; as described for NP13AP023, this sample has general hematite reddening of K-feldspar and slight sericitic alteration of plagioclase throughout. Around the epidote veinlets further hematite is added to sericitised plagioclase giving dark reddish colour, and to K-feldspar giving bright red colour; mafic sites may be slightly chloritised.)
+NHM_MIN_Part_25_of_26.tsv | 2,000 terms | Title: NHM London: Mineralogy — Part 25/26 (Veinlets of red cinnabar with brassy chalcopyrite in dark quartzite. – Xenocrysts)
+NHM_MIN_Part_26_of_26.tsv | 430 terms | Title: NHM London: Mineralogy — Part 26/26 (Xenocrysts & xenoliths – Ødegårdite)
