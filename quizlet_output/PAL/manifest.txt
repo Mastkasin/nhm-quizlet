@@ -1,0 +1,29 @@
+NHM London Quizlet Archive — Palaeontology (PAL)
+Total Raw Specimens Scanned: 633,283
+Unique Terms Exported:       44,925
+Total Quizlet Sets (<=2000): 23
+==============================================================================
+
+NHM_PAL_Part_01_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 01/23 (" Chiton " sp. – Annectocyma sp.)
+NHM_PAL_Part_02_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 02/23 (Annelida Lamarck, 1809 – Barrandeops forteyi McKellar & Chatterton, 2009)
+NHM_PAL_Part_03_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 03/23 (Barrandia homfrayi Hicks, 1875 – Callistocythere crispata (Brady, 1868))
+NHM_PAL_Part_04_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 04/23 (Callistocythere curryi Horne, Lord, Robinson and Whittaker, 1990 – Cirsocerithium subspinosum (Deshayes in Leymerie, 1842))
+NHM_PAL_Part_05_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 05/23 (Cirsotrema acutum (J. Sowerby, 1813) – Cupressinocladus valdensis (Seward) Seward, 1919)
+NHM_PAL_Part_06_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 06/23 (Cupressinoxylon barberi – Diadema diadema versipora Woodward)
+NHM_PAL_Part_07_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 07/23 (Diadema mackiei Woodward – Enoplocoelia armata (Klipstein, 1845))
+NHM_PAL_Part_08_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 08/23 (Enseosteus jaekeli Gross, 1932 – Fusulina verneuili Moeller S. S. Schellwien, 1908)
+NHM_PAL_Part_09_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 09/23 (Fusulinella biconica (Hayasaka) – Glomospira gaultinus)
+NHM_PAL_Part_10_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 10/23 (Glomospira gordialis (Jones and Parker 1860) – Hieraaetus moorei (Haast, 1872))
+NHM_PAL_Part_11_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 11/23 (Hildaites – Lacertilia)
+NHM_PAL_Part_12_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 12/23 (Lacertilia indet. – Lonchodina paraclaviger Rexroad)
+NHM_PAL_Part_13_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 13/23 (Lonchodina projecta – Microporella tanyae)
+NHM_PAL_Part_14_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 14/23 (Micropristis infraphylum Gnathostomata Capetta, 1980 – Nonion chapapotensis Cole, 1928)
+NHM_PAL_Part_15_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 15/23 (Nonion commune (d'Orbigny, 1846) – Ozarkodina n. sp. c Männik, Miller & Hairapetian)
+NHM_PAL_Part_16_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 16/23 (Ozarkodina n. sp. d Mannik, Miller and Hairapetian – Phragmorthis (Cooper, 1956))
+NHM_PAL_Part_17_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 17/23 (Phragmorthis conciliata Popov, 1985 – Priscoficus smithi (J. de C. Sowerby))
+NHM_PAL_Part_18_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 18/23 (Priscoficus smithi (J. de C. Sowerby, 1827) – Quinqueloculina partschii Orbigny, 1846)
+NHM_PAL_Part_19_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 19/23 (Quinqueloculina philippinensis Cushman – Scardamyctops palmeri Todd MS.)
+NHM_PAL_Part_20_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 20/23 (Scatopsidae – Spiroplecta complanata Parker & Jones)
+NHM_PAL_Part_21_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 21/23 (Spiroplecta Ehrenberg, 1844 – Thalmannita sp.)
+NHM_PAL_Part_22_of_23.tsv | 2,000 terms | Title: NHM London: Palaeontology — Part 22/23 (Thamnasteria concinna – Venericardia subelegans (S.V. Wood, 1871))
+NHM_PAL_Part_23_of_23.tsv | 925 terms | Title: NHM London: Palaeontology — Part 23/23 (Venericardia subterclass Archiheterodonta Lamarck, 1801 – �colubroides)
